@@ -1,1 +1,6 @@
-Welcome to the chate-web wiki!
+Main features
+* Real time chat app
+* Real time notifications
+* User posts
+* Forum
+* Leaderboard
